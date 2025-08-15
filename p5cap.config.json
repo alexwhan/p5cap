@@ -1,0 +1,11 @@
+{
+  "sketchDir": "sketch",
+  "width": 1024,
+  "height": 1024,
+  "deviceScaleFactor": 1,
+  "doneSignal": "window.renderDone === true",
+  "outDir": "gallery",
+  "manifest": "manifest.csv",
+  "query": "seed",
+  "timeoutMs": 60000
+}

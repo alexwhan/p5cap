@@ -1,0 +1,17 @@
+{
+  "name": "p5-commit-gallery",
+  "version": "0.0.1",
+  "type": "module",
+  "bin": {
+    "p5cap": "bin/p5cap.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "serve-handler": "^6.1.5"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.16.2"
+  }
+}
