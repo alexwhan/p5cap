@@ -1,0 +1,8 @@
+{
+  "name": "artcap",
+  "scripts": {
+    "build": "echo 'build'",
+    "test": "echo 'test'",
+    "lint": "echo 'lint'"
+  }
+}
